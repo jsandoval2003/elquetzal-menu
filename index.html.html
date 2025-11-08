@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>El Quetzal - Menú del Día</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      color: #333;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin: 20px 0;
+      color: #2c3e50;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .menu-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .platillo {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .platillo:hover {
+      transform: translateY(-8px);
+    }
+
+    .platillo img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-bottom: 3px solid #e74c3c;
+    }
+
+    .info {
+      padding: 18px;
+    }
+
+    .nombre {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 8px;
+    }
+
+    .precio {
+      font-size: 1.5rem;
+      color: #e74c3c;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .menu-container {
+        grid-template-columns: 1fr;
+      }
+      h1 { font-size: 2.2rem; }
+      .logo { max-width: 300px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- TU LOGO (ya lo tienes en la carpeta) -->
+    <img src="logo.jpg" alt="Logo El Quetzal" class="logo">
+    <h1>Menú del Día</h1>
+  </header>
+
+  <div class="menu-container">
+
+    <!-- 1. Churrasco Chapín -->
+    <div class="platillo">
+      <img src="churrasco.jpg" alt="Churrasco Chapín">
+      <div class="info">
+        <div class="nombre">Churrasco Chapín</div>
+        <div class="precio">Q35</div>
+      </div>
+    </div>
+
+    <!-- 2. Desayuno Chapín -->
+    <div class="platillo">
+      <img src="desayuno.jpg" alt="Desayuno Chapín">
+      <div class="info">
+        <div class="nombre">Desayuno Chapín</div>
+        <div class="precio">Q35</div>
+      </div>
+    </div>
+
+    <!-- 3. Caldo de Pollo -->
+    <div class="platillo">
+      <img src="caldo.jpg" alt="Caldo de Pollo">
+      <div class="info">
+        <div class="nombre">Caldo de Pollo</div>
+        <div class="precio">Q25</div>
+      </div>
+    </div>
+
+    <!-- 4. Kak'ik -->
+    <div class="platillo">
+      <img src="kakik.jpg" alt="Kak'ik">
+      <div class="info">
+        <div class="nombre">Kak'ik</div>
+        <div class="precio">Q25</div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
